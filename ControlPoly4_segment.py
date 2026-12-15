@@ -95,7 +95,7 @@ class ControlPoly4_segment():
 				AN.Point_onCurve(above,AN_Curve, 1)
 				above.ViewObject.Proxy=0 # just set it to something different from None (this assignment is needed to run an internal notification)
 				above.ViewObject.PointSize = 8.00
-				above.ViewObject.PointColor = (0.00,0.00,0.00)
+				above.ViewObject.PointColor = (1.00,1.00,1.00)
 			# print("below :", below, ", ", uBelow)
 			# print("above :", above, ", ", uAbove)
 			Point_onCurve_0 = below	# this is a resilient link to the underlying object
